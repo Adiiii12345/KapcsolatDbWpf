@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "KapcsolatDbWpf": {
+      "commandName": "Project"
+    },
+    "KapcsolatDbKonzol": {
+      "commandName": "Project",
+      "commandLineArgs": "--stat"
+    }
+  }
+}
